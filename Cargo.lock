@@ -1726,15 +1726,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "boolmesh"
-version = "0.2.3"
-dependencies = [
- "bevy",
- "glam 0.32.1",
- "rayon",
-]
-
-[[package]]
 name = "bumpalo"
 version = "3.18.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2657,6 +2648,15 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2c4ee00b289aba7a9e5306d57c2d05499b2e5dc427f84ac708bd2c090212cf3e"
 dependencies = [
  "gl_generator",
+]
+
+[[package]]
+name = "golf_boolmesh"
+version = "0.3.0"
+dependencies = [
+ "bevy",
+ "glam 0.32.1",
+ "rayon",
 ]
 
 [[package]]

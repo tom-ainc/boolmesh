@@ -1,13 +1,13 @@
 [package]
-name = "boolmesh"
-version = "0.2.3"
+name = "golf_boolmesh"
+version = "0.3.0"
 edition = "2024"
-description = "Robust 3D mesh boolean library in pure Rust"
+description = "Robust 3D mesh boolean library in pure Rust (fork of boolmesh with typed errors, face-source tracking and robustness fixes)"
 rust-version = "1.88"
 license = "MPL-2.0"
 readme = "README.md"
-repository = "https://github.com/komietty/boolmesh"
-homepage = "https://github.com/komietty/boolmesh"
+repository = "https://github.com/tom-ainc/boolmesh"
+homepage = "https://github.com/tom-ainc/boolmesh"
 authors = ["Saki Komikado <komietty@gmail.com>"]
 keywords = ["mesh", "boolean", "csg", "geometry", "modeling"]
 categories = ["algorithms", "mathematics", "graphics", "simulation", "game-development"]

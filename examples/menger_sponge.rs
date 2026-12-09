@@ -8,10 +8,10 @@ use bevy::asset::RenderAssetUsages;
 use bevy::light::CascadeShadowConfigBuilder;
 use bevy::input::mouse::{AccumulatedMouseMotion, AccumulatedMouseScroll, MouseScrollUnit};
 use bevy::render::render_resource::{Extent3d, PrimitiveTopology, TextureDimension, TextureFormat};
-use boolmesh::prelude::*;
-use boolmesh::Real;
+use golf_boolmesh::prelude::*;
+use golf_boolmesh::Real;
 
-type Uv = boolmesh::Vec2;
+type Uv = golf_boolmesh::Vec2;
 type Buf = (Vec<f64>, Vec<usize>, Vec<Uv>);
 
 fn main() {
@@ -102,7 +102,7 @@ pub fn menger_sponge(n: usize) -> Manifold<Uv> {
     let holes_z = Manifold::new_with_values(&holes.0, &holes.1, &holes.2).unwrap();
 
     let rot = |rx: f64, ry: f64, rz: f64| {
-        let r = boolmesh::Mat3::from_euler(glam::EulerRot::XYZ, rx as Real, ry as Real, rz as Real);
+        let r = golf_boolmesh::Mat3::from_euler(glam::EulerRot::XYZ, rx as Real, ry as Real, rz as Real);
         let snap = |v: Real| if (v - 0.5).abs() < 1e-4 { 0.5 } else if (v + 0.5).abs() < 1e-4 { -0.5 } else { v as f64 };
         let flat = holes_z.ps.iter().flat_map(|p| { let p = r * *p; [snap(p.x), snap(p.y), snap(p.z)] }).collect::<Vec<_>>();
         let idx = holes_z.hs.iter().map(|h| h.tail).collect::<Vec<_>>();

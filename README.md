@@ -1,8 +1,17 @@
-# boolmesh
+# golf_boolmesh
+
+> A fork of [boolmesh](https://github.com/komietty/boolmesh) by Saki Komikado, published so that crates depending on these fixes can be released. The changes have been proposed upstream; once they land there, prefer `boolmesh`.
+>
+> To keep `boolmesh::` paths in your code, depend on it under the original name:
+>
+> ```toml
+> boolmesh = { package = "golf_boolmesh", version = "0.3" }
+> ```
+
 
 [![License: MPL-2.0](https://img.shields.io/badge/License-MPL%202.0-brightgreen.svg)](https://opensource.org/licenses/MPL-2.0)
-[![Crates.io](https://img.shields.io/crates/v/boolmesh.svg)](https://crates.io/crates/boolmesh)
-[![Docs.rs](https://img.shields.io/docsrs/boolmesh)](https://docs.rs/boolmesh)
+[![Crates.io](https://img.shields.io/crates/v/golf_boolmesh.svg)](https://crates.io/crates/golf_boolmesh)
+[![Docs.rs](https://img.shields.io/docsrs/golf_boolmesh)](https://docs.rs/golf_boolmesh)
 [![Test](https://github.com/komietty/boolmesh/actions/workflows/test.yml/badge.svg)](https://github.com/komietty/boolmesh/actions/workflows/test.yml)
 
 ![ms](https://raw.githubusercontent.com/komietty/boolmesh/v0.2.0/examples/menger_sponge.png)
@@ -42,7 +51,7 @@ let values = &result.vals; // one value per triangle corner: values[i] belongs t
 Example of a Menger Sponge generator can be found in the examples folder.
 
 ```
- cargo run --package boolmesh --release --example menger_sponge --features=bevy,rayon,f32
+ cargo run --package golf_boolmesh --release --example menger_sponge --features=bevy,rayon,f32
 ```
 
 ### Errors and face sources
